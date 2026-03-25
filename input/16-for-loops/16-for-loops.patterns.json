@@ -1,0 +1,9 @@
+[
+    {
+        "vulnerability": "ForLoopTaint",
+        "sources": ["source"],
+        "sanitizers": [],
+        "sinks": ["sink"],
+        "implicit": "no"
+    }
+]

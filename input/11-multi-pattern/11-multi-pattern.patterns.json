@@ -1,0 +1,16 @@
+[
+    {
+        "vulnerability": "UserLeak",
+        "sources": ["get_user"],
+        "sanitizers": [],
+        "sinks": ["log"],
+        "implicit": "no"
+    },
+    {
+        "vulnerability": "AdminLeak",
+        "sources": ["get_admin"],
+        "sanitizers": [],
+        "sinks": ["log"],
+        "implicit": "no"
+    }
+]

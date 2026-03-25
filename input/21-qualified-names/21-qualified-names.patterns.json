@@ -1,0 +1,16 @@
+[
+    {
+        "vulnerability": "XSS",
+        "sources": ["request.GET", "request.POST"],
+        "sanitizers": ["html.escape"],
+        "sinks": ["HttpResponse", "render"],
+        "implicit": "no"
+    },
+    {
+        "vulnerability": "PathTraversal",
+        "sources": ["user.input.path"],
+        "sanitizers": [],
+        "sinks": ["open"],
+        "implicit": "no"
+    }
+]

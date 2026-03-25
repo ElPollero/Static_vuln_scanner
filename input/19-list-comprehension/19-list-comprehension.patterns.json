@@ -1,0 +1,9 @@
+[
+    {
+        "vulnerability": "ComprehensionTaint",
+        "sources": ["source"],
+        "sanitizers": [],
+        "sinks": ["sink"],
+        "implicit": "no"
+    }
+]

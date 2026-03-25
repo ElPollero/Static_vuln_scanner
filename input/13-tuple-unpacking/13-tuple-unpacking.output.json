@@ -1,0 +1,10 @@
+[
+    {
+        "vulnerability": "TupleLeak_1",
+        "source": ["source", 2],
+        "sink": ["sink", 5],
+        "flows": [
+            ["explicit", []]
+        ]
+    }
+]

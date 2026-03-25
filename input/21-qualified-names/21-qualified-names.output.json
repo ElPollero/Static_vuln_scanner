@@ -1,0 +1,58 @@
+[
+    {
+        "vulnerability": "XSS_1",
+        "source": [
+            "request.GET",
+            7
+        ],
+        "sink": [
+            "HttpResponse",
+            8
+        ],
+        "flows": [
+            [
+                "explicit",
+                []
+            ]
+        ]
+    },
+    {
+        "vulnerability": "XSS_2",
+        "source": [
+            "request.POST",
+            15
+        ],
+        "sink": [
+            "render",
+            16
+        ],
+        "flows": [
+            [
+                "explicit",
+                [
+                    [
+                        "html.escape",
+                        15
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "vulnerability": "PathTraversal_1",
+        "source": [
+            "user.input.path",
+            11
+        ],
+        "sink": [
+            "open",
+            12
+        ],
+        "flows": [
+            [
+                "explicit",
+                []
+            ]
+        ]
+    }
+] 

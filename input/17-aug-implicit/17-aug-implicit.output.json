@@ -1,0 +1,10 @@
+    [
+    {
+        "vulnerability": "ImplicitAug_1",
+        "source": ["source", 5],
+        "sink": ["sink", 11],
+        "flows": [
+            ["implicit", []]
+        ]
+    }
+] 

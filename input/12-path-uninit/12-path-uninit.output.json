@@ -1,0 +1,10 @@
+[
+    {
+        "vulnerability": "UninitCheck_1",
+        "source": ["x", 9],
+        "sink": ["sink", 9],
+        "flows": [
+            ["explicit", []]
+        ]
+    }
+]

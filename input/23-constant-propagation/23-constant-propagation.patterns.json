@@ -1,0 +1,9 @@
+[
+    {
+        "vulnerability": "ConstProp",
+        "sources": ["source"],
+        "sanitizers": [],
+        "sinks": ["sink"],
+        "implicit": "no"
+    }
+]

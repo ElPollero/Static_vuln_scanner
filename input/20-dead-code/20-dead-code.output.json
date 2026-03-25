@@ -1,0 +1,19 @@
+[
+    {
+        "vulnerability": "DeadCodeTest_1",
+        "source": [
+            "source",
+            8
+        ],
+        "sink": [
+            "sink",
+            9
+        ],
+        "flows": [
+            [
+                "explicit",
+                []
+            ]
+        ]
+    }
+] 

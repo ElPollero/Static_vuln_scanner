@@ -1,0 +1,9 @@
+[
+    {
+        "vulnerability": "UninitCheck",
+        "sources": [], 
+        "sanitizers": [],
+        "sinks": ["sink"],
+        "implicit": "no"
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "vulnerability": "TryExceptFlow",
+        "sources": ["source"],
+        "sanitizers": [],
+        "sinks": ["sink"],
+        "implicit": "no"
+    }
+]

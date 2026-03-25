@@ -1,0 +1,9 @@
+[
+    {
+        "vulnerability": "AugmentedLeak",
+        "sources": ["source"],
+        "sanitizers": [],
+        "sinks": ["sink"],
+        "implicit": "no"
+    }
+]

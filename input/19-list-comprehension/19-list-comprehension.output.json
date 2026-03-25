@@ -1,0 +1,121 @@
+[
+    {
+        "vulnerability": "ComprehensionTaint_1",
+        "source": [
+            "source",
+            2
+        ],
+        "sink": [
+            "sink",
+            3
+        ],
+        "flows": [
+            [
+                "explicit",
+                []
+            ]
+        ]
+    },
+    {
+        "vulnerability": "ComprehensionTaint_2",
+        "source": [
+            "x",
+            2
+        ],
+        "sink": [
+            "sink",
+            3
+        ],
+        "flows": [
+            [
+                "explicit",
+                []
+            ]
+        ]
+    },
+    {
+        "vulnerability": "ComprehensionTaint_3",
+        "source": [
+            "source",
+            6
+        ],
+        "sink": [
+            "sink",
+            7
+        ],
+        "flows": [
+            [
+                "explicit",
+                []
+            ]
+        ]
+    },
+    {
+        "vulnerability": "ComprehensionTaint_4",
+        "source": [
+            "y",
+            6
+        ],
+        "sink": [
+            "sink",
+            7
+        ],
+        "flows": [
+            [
+                "explicit",
+                []
+            ]
+        ]
+    },
+    {
+        "vulnerability": "ComprehensionTaint_5",
+        "source": [
+            "source",
+            10
+        ],
+        "sink": [
+            "sink",
+            11
+        ],
+        "flows": [
+            [
+                "explicit",
+                []
+            ]
+        ]
+    },
+    {
+        "vulnerability": "ComprehensionTaint_6",
+        "source": [
+            "k",
+            10
+        ],
+        "sink": [
+            "sink",
+            11
+        ],
+        "flows": [
+            [
+                "explicit",
+                []
+            ]
+        ]
+    },
+    {
+        "vulnerability": "ComprehensionTaint_7",
+        "source": [
+            "v",
+            10
+        ],
+        "sink": [
+            "sink",
+            11
+        ],
+        "flows": [
+            [
+                "explicit",
+                []
+            ]
+        ]
+    }
+] 

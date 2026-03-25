@@ -1,0 +1,36 @@
+[
+    {
+        "vulnerability": "TryExceptFlow_1",
+        "source": [
+            "source",
+            3
+        ],
+        "sink": [
+            "sink",
+            6
+        ],
+        "flows": [
+            [
+                "explicit",
+                []
+            ]
+        ]
+    },
+    {
+        "vulnerability": "TryExceptFlow_2",
+        "source": [
+            "source",
+            10
+        ],
+        "sink": [
+            "sink",
+            12
+        ],
+        "flows": [
+            [
+                "explicit",
+                []
+            ]
+        ]
+    }
+] 

@@ -1,0 +1,36 @@
+[
+    {
+        "vulnerability": "TupleUnpackLoop_1",
+        "source": [
+            "source",
+            2
+        ],
+        "sink": [
+            "sink",
+            4
+        ],
+        "flows": [
+            [
+                "explicit",
+                []
+            ]
+        ]
+    },
+    {
+        "vulnerability": "TupleUnpackLoop_2",
+        "source": [
+            "source",
+            2
+        ],
+        "sink": [
+            "sink",
+            5
+        ],
+        "flows": [
+            [
+                "explicit",
+                []
+            ]
+        ]
+    }
+] 

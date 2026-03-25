@@ -1,0 +1,18 @@
+[
+    {
+        "vulnerability": "BoolLeak_1",
+        "source": ["source", 3],
+        "sink": ["sink", 4],
+        "flows": [
+            ["explicit", []]
+        ]
+    },
+    {
+        "vulnerability": "BoolLeak_2",
+        "source": ["source", 7],
+        "sink": ["sink", 8],
+        "flows": [
+            ["explicit", []]
+        ]
+    }
+] 

@@ -1,0 +1,18 @@
+[
+    {
+        "vulnerability": "UserLeak_1",
+        "source": ["get_user", 1],
+        "sink": ["log", 7],
+        "flows": [
+            ["explicit", []]
+        ]
+    },
+    {
+        "vulnerability": "AdminLeak_1",
+        "source": ["get_admin", 2],
+        "sink": ["log", 7],
+        "flows": [
+            ["explicit", []]
+        ]
+    }
+]
